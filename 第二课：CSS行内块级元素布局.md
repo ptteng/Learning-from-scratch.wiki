@@ -6,7 +6,7 @@
 
 视频传送门：https://v.qq.com/x/page/l0675tsgywz.html
 
-1.行内块级元素布局
+**1.行内块级元素布局**
 
 上一节里面我们讲到了float浮动布局以及它的一些使用方法，在这一节里会将到行内块级元素布局的方法。
 
@@ -104,7 +104,7 @@ html的元素最开始是只有行内元素和块级元素两种，大多数元�
 
 其二是对父级元素加上font-size:0，这样字体大小为0的情况下空格也不再占据空间因此间隙问题得以解决。
 
-2.定位
+**2.定位**
 
 定位position，这个属性的目的是更改盒子与环境的位置关系。它有4种属性值：
   
@@ -135,51 +135,325 @@ relative的使用可以看如下例子：
 
 
 
-<style>
+<-style>
 
-div {
+-div {
 
-    display: inline-block;
+    -display: inline-block;
 
-    width: 100px;
+    -width: 100px;
 
-    height: 100px;
+    -height: 100px;
 
-    background-color: red;
+    -background-color: red;
 
-    color: #fff;
+    -color: #fff;
 
-    text-align: center;
+    -text-align: center;
 
-    line-height: 100px;
+    -line-height: 100px;
 
-    font-size: 30px;
+    -font-size: 30px;
 
-}
+-}
 
-div:nth-child(2) {
+-div:nth-child(2) {
 
-    position: relative;
+    -position: relative;
 
-    top: 20px;
+    -top: 20px;
 
-    left: 20px;
+    -left: 20px;
 
-    border: 1px solid #333;
+    -border: 1px solid #333;
 
-}
+-}
 
-</style>
+<-/style>
 
-<body>
+<-body>
 
-    <div>1</div>
+    <-div>1</div>
 
-    <div>2</div>
+    <-div>2</div>
 
-    <div>3</div>
+    <-div>3</div>
 
-    <div>4</div>
+    <-div>4</div>
 
-</body>
+<-/body>
 
+页面效果如下：
+
+![](https://mmbiz.qpic.cn/mmbiz_png/XtW1Crh3swNTnzQG3ylD5iaBvMFqYeK5gVMu0ztY8ibqoAW0mjz3Tur3wVSZafUELmAnniaxicxAWOtoo9kfibq8wCA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+
+可以看出来在设置relative之后，可以对该元素设置left，right的方位的属性，并且不会影响该元素在文档流中的位置。
+
+
+absolute的使用可以看如下例子：
+
+<-style media="screen">
+
+   - .parent {
+
+       - padding: 50px;
+
+      -  background: #eee;
+
+       - width: 500px;
+
+        -height: 300px;
+
+  -  }
+
+   - .child {
+
+   -     background: #ccc;
+
+   -     /* position: relative; */
+
+    }
+
+   - .item {
+
+     -   display: inline-block;
+
+       - width: 50px;
+
+       - height: 50px;
+
+       - background: yellow;
+
+   - }
+
+    -.item:nth-child(3) {
+
+        -position: absolute;
+
+        -background: red;
+
+        -left: 10px;
+
+        -top: 10px;
+
+    -}
+
+<-/style>
+
+<-body>
+
+    <-div class="parent">
+
+        <-div class="child">
+
+            <-div class="item"></div>
+
+            <-div class="item"></div>
+
+            <-div class="item"></div>
+
+            <-div class="item"></div>
+
+            <-div class="item"></div>
+
+        <-/div>
+
+    <-/div>
+
+<-/body>
+
+
+
+其展示效果如下：
+
+![](https://mmbiz.qpic.cn/mmbiz_png/XtW1Crh3swNTnzQG3ylD5iaBvMFqYeK5gtjuro6VficNChe103U8DhKBCt3icw4oCdUdoh3MjPCVuXMMuiaR7PNkfw/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+
+
+
+可以看出来，absolute绝对定位会向上在祖先级元素里寻找有relative的元素，以它作为定位的基准，如果祖先级元素里都没有relative，那它会以根元素作为基准。
+
+
+
+fixed的使用可以看如下例子：
+
+
+
+<-style media="screen">
+
+  -  body {
+
+     -   margin: 0;
+
+    }
+
+   - header {
+
+        -position: fixed;
+
+        -top: 0;
+
+        -width: 100%;
+
+        -background: rgba(38, 135, 182, 0.85);
+
+        -text-align: center;
+
+        -line-height: 2.6em;
+
+        -color: #fff;
+
+    -}
+
+    -header > i {
+
+        -float: left;
+
+    -}
+
+    -footer {
+
+        -position: fixed;
+
+        -bottom: 0;
+
+        -width: 100%;
+
+        -background: rgba(65, 65, 65, 0.47);
+
+        -line-height: 2.6em;
+
+        -text-align: center;
+
+    -}
+
+<-/style>
+
+<-body>
+
+   <-header>
+
+        -奇妙的文章
+
+    <-/header>
+
+    <-footer><button>点击就送</button></footer>
+
+    <-section>
+
+        -文案分工
+
+        -形成场景规范角色规范
+
+        -李晴找到位置
+
+        <-p>
+
+           -summis fabulas elit ne iis o amet quae eram id sint non ad sunt singulis ne ne
+
+            -aliquip non appellat.
+
+        <-/p>
+
+        <-p>
+
+            -Illum probant firmissimum. Eu qui quae culpa dolore, anim ad fabulas non elit ut
+
+            -expetendis nulla commodo laborum eu elit deserunt des
+
+        <-/p>
+
+        <-p>
+
+           - Quamquam magna iis possumus eruditionem, litteris praetermissum an litteris.
+
+            -Ullamco sempitern
+
+        <-/p>
+
+        <-p>
+
+            -Et quid commodo coniunctione, proident sed tempor. Quo quamquam aut commodo qui
+
+            -magna sed nostrud ut export
+
+        <-/p>
+
+        <-p>
+
+            -Appellat illum excepteur ne de officia graviterque et commodo se ullamco, in nam
+
+            -domesticarum. 
+
+        <-/p>
+
+        <-p>
+
+           - Eram ubi probant ad culpa, eu ab elit eram esse ut dolor probant qui fore quae
+
+            -hic amet e eiusmod a sint.
+
+        <-/p>
+
+        <-p>
+
+            -Quis domesticarum singulis sunt proident ex elit laboris o fugiat anim. Eram o
+
+            -iudicem e e fore offendit commodo.
+
+        <-/p>
+
+        <-p>
+
+            -Ex sunt incididunt fidelissimae ita doctrina qui quis. Laborum ea aute laboris.
+
+            -Fabulas dolore ullamco, labore offendit quo tempor eram.Non noster graviterque,
+
+            -ut sunt mandaremus excepteur. E quid occaecat commodo, a quid duis se consequat.
+
+            -E malis ea quorum.
+
+        <-/p>
+
+        <-p>
+
+            -Duis quibusdam est exquisitaque, sed nostrud graviterque de tempor ita id enim
+
+            -vidisse.
+
+        <-/p>
+
+        <-p>
+
+            -E duis aliquip concursionibus, proident ex irure, labore ea possumus id
+
+            -incurreret sed eram. Quem deserunt quo aute quis,.
+
+        <-/p>
+
+    <-/section>
+
+<-/body>
+
+
+
+其展示效果如下：
+
+![](https://mmbiz.qpic.cn/mmbiz_png/XtW1Crh3swNTnzQG3ylD5iaBvMFqYeK5g6M7AUH2U3MToUrB5TIGkCia7UIxZVnes2L4jKYVx2PQzeC2qMVGqHmA/640?wx_fmt=png&tp=webp&wxfrom=5&wx_lazy=1&wx_co=1)
+
+可以看出来当对元素设置了fixed之后，它的绝对定位是相对于屏幕来讲的。
+
+因此只要灵活运用定位，能为我们的布局增加不少色彩，实现更加丰富的网页开发。
+
+以上就是CSS布局与定位课程的文字解析啦
+
+职业选择、求职辅导、学习规划、困难答疑、技术交流等等，都可以加入IT交流群828691304
+
+或者加大师姐微信咨询也可以哟
+
+微信号：it_xzy
+
+技能树.IT修真院 http://www.jnshu.com
+
+“我们相信人人都可以成为一个工程师，现在开始，找个师兄，带你入门，学习的路上不再迷茫。这里是技能树.IT修真院，初学者转行到互联网行业的聚
+
+集地。"
