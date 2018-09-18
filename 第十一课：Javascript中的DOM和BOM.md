@@ -33,23 +33,23 @@ HTML的文档document页面是一切的基础，没有它dom就无从谈起。
 
 
 
--<html>
+<-html>
 
--<head>
+<-head>
 
--<title>文档标题</title>
+<-title>文档标题</title>
 
--</head>
+<-/head>
 
--<body>
+<-body>
 
--<a href=“”>我的链接</a>
+<-a href=“”>我的链接</a>
 
--<h1>我的标题</h1>
+<-h1>我的标题</h1>
 
--</body>
+<-/body>
 
--</html>
+<-/html>
 
 
 
