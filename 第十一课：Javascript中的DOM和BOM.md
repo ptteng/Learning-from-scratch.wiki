@@ -535,7 +535,8 @@ prompt则是生成一个提示框，用于提示用户输入一些文本内容�
 
 
 
-属性例子说明hash#artical返回url中的hash值，就是#后面的字符http://hostwww.baidu.com:80返回服务器名称和端口http://hostnamewww.baidu.com返回不带端口的服务器名称hrefhttp://www.baidu.com返回当前页面的完整urlpathname/search/返回url中的目录port80返回端口号，如果没有则是空字符串protocolhttp:返回页面所使用的协议search?q=java返回url中查询的字符串，以？开头
+属性例子说明hash#artical返回url中的hash值，就是#后面的字符   http://hostwww.baidu.com:80   返回服务器名称和端口 
+  http://hostnamewww.baidu.com   返回不带端口的服务器名称   hrefhttp://www.baidu.com  返回当前页面的完整   urlpathname/search/返回 url 中的目录 port80 返回端口号，如果没有则是空字符串  protocolhttp:  返回页面所使用的协议 search?q=java 返回 url 中查询的字符串，以？开头
 
 
 
