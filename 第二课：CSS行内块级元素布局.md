@@ -38,31 +38,31 @@ html的元素最开始是只有行内元素和块级元素两种，大多数元�
 
 比如当我们要完成九宫格布局的代码是这样的：
 
-<style media="screen">
+<-style media="screen">
 
-    body {
+    -body {
 
-        margin: 0;
+        -margin: 0;
 
-        font-size: 0;
-
-    }
-
-    div {
-
-        display: inline-block;
-
-        background-color: orange;
-
-        border-radius: 5px;
-
-        width: 30vw;
-
-        height: 30vw;
-
-        margin: 1.5vw 0 0 1.5vw;
+        -font-size: 0;
 
     }
+
+    -div {
+
+       - display: inline-block;
+
+      -  background-color: orange;
+
+       - border-radius: 5px;
+
+      -  width: 30vw;
+
+      -  height: 30vw;
+
+      -  margin: 1.5vw 0 0 1.5vw;
+
+   - }
 
 <-/style>
 
