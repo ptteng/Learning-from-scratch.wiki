@@ -64,31 +64,31 @@ html的元素最开始是只有行内元素和块级元素两种，大多数元�
 
     }
 
-<·/style>
+<-/style>
 
-<·/head>
+<-/head>
 
-<·body>
+<-body>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-    <·div></div>
+    <-div></div>
 
-<·/body>
+<-/body>
 
 这样的布局方式也是会有一些去诶按的，比如IE6，7上支持会有一些问题。
 
