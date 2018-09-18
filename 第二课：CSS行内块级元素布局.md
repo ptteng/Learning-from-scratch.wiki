@@ -62,7 +62,7 @@ html的元素最开始是只有行内元素和块级元素两种，大多数元�
 
       -  margin: 1.5vw 0 0 1.5vw;
 
-   - }
+   -}
 
 <-/style>
 
@@ -115,4 +115,71 @@ static：
 效。
 
 relative：
+
+相对定位的元素是在文档中的正常位置偏移给定的值，但是不影响其他元素的偏移。
+
+absolute：
+
+相对定位的元素并未脱离文档流，而绝对定位的元素则脱离了文档流。
+
+绝对定位元素相对于最近的非 static 祖先元素定位。当这样的祖先元素不存在时，则相对于ICB（inital container block, 初始包含块）。
+
+fixed：
+
+固定定位
+
+和绝对定位类似，但元素的基准块是viewport视窗。
+
+这种定位常用于创建在滚动屏幕上还有固定元素的地方。
+relative的使用可以看如下例子：
+
+
+
+<style>
+
+div {
+
+    display: inline-block;
+
+    width: 100px;
+
+    height: 100px;
+
+    background-color: red;
+
+    color: #fff;
+
+    text-align: center;
+
+    line-height: 100px;
+
+    font-size: 30px;
+
+}
+
+div:nth-child(2) {
+
+    position: relative;
+
+    top: 20px;
+
+    left: 20px;
+
+    border: 1px solid #333;
+
+}
+
+</style>
+
+<body>
+
+    <div>1</div>
+
+    <div>2</div>
+
+    <div>3</div>
+
+    <div>4</div>
+
+</body>
 
