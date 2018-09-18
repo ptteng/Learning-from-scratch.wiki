@@ -176,7 +176,7 @@ ball[spec]; // red
 /-/ ball.size = 12
 
 /-/ ball.border = 2
--
+
 -// 如果希望继承的属性不显示，那么可以用hasOwnProperty函数来过滤一遍
 
 -var bar = {a: 1, b: 2, c: 3};
