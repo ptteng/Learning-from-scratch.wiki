@@ -339,7 +339,7 @@ ES5的新规范，Object.create()，它允许你为创建的对象选择其对�
 -c1.callColor();
 
 -c2.callColor();
--
+
 
 
 这里所生成的实例c1和c2，他们的callColor方法其实都是同一个内存地址，都是指向的同一个prototype对象，这样提高了运行效率：
